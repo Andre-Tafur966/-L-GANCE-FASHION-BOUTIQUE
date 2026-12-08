@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ÉLÉGANCE Fashion Boutique. Descubre nuestra colección de moda masculina y femenina.">
+
+    <title>ÉLÉGANCE | Fashion Boutique</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- =================================
+         ENCABEZADO
+    ================================== -->
+
+    <header class="encabezado">
+
+        <div class="logo">
+            <h1>ÉLÉGANCE</h1>
+            <span>FASHION BOUTIQUE</span>
+        </div>
+
+        <nav class="navegacion" id="navegacion">
+            <a href="#inicio">Inicio</a>
+            <a href="#hombres">Hombres</a>
+            <a href="#mujeres">Mujeres</a>
+            <a href="#coleccion">Colección</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="acciones-header">
+
+            <a href="#coleccion" class="icono-header" aria-label="Colección">
+                <i class="fas fa-search"></i>
+            </a>
+
+            <a href="#coleccion" class="icono-header" aria-label="Productos">
+                <i class="fas fa-shopping-bag"></i>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =================================
+             PORTADA PRINCIPAL
+        ================================== -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-imagen">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2000&q=85"
+                    alt="Modelo luciendo una colección de moda"
+                >
+
+            </div>
+
+            <div class="hero-contenido">
+
+                <span class="subtitulo">
+                    NUEVA COLECCIÓN 2026
+                </span>
+
+                <h2>
+                    La elegancia
+                    <br>
+                    está en tu estilo.
+                </h2>
+
+                <p>
+                    Descubre prendas que reflejan tu personalidad.
+                    Moda masculina y femenina para quienes desean
+                    destacar con distinción.
+                </p>
+
+                <a href="#coleccion" class="boton-dorado">
+                    DESCUBRIR COLECCIÓN
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="hero-etiqueta">
+                ELEGANCIA · ESTILO · DISTINCIÓN
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             BENEFICIOS
+        ================================== -->
+
+        <section class="beneficios">
+
+            <div class="beneficio">
+                <i class="fas fa-gem"></i>
+                <h3>Estilo exclusivo</h3>
+                <p>Prendas seleccionadas para ti.</p>
+            </div>
+
+            <div class="beneficio">
+                <i class="fas fa-star"></i>
+                <h3>Diseño y calidad</h3>
+                <p>Detalles que marcan la diferencia.</p>
+            </div>
+
+            <div class="beneficio">
+                <i class="fas fa-truck"></i>
+                <h3>Atención personalizada</h3>
+                <p>Una experiencia de compra especial.</p>
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             CATEGORÍAS
+        ================================== -->
+
+        <section class="categorias seccion" id="coleccion">
+
+            <div class="titulo-seccion">
+
+                <span>ENCUENTRA TU ESTILO</span>
+
+                <h2>Explora nuestras colecciones</h2>
+
+                <p>
+                    Diseños seleccionados para cada personalidad
+                    y ocasión.
+                </p>
+
+            </div>
+
+            <div class="contenedor-categorias">
+
+                <!-- HOMBRES -->
+
+                <article class="categoria-card" id="hombres">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&q=85"
+                        alt="Moda elegante para hombres"
+                        loading="lazy"
+                    >
+
+                    <div class="categoria-contenido">
+
+                        <span>COLECCIÓN MASCULINA</span>
+
+                        <h3>Hombres</h3>
+
+                        <a href="#productos-hombres">
+                            DESCUBRIR PRENDAS
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MUJERES -->
+
+                <article class="categoria-card" id="mujeres">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=85"
+                        alt="Moda femenina elegante"
+                        loading="lazy"
+                    >
+
+                    <div class="categoria-contenido">
+
+                        <span>COLECCIÓN FEMENINA</span>
+
+                        <h3>Mujeres</h3>
+
+                        <a href="#productos-mujeres">
+                            DESCUBRIR PRENDAS
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             PRODUCTOS MASCULINOS
+        ================================== -->
+
+        <section class="productos seccion" id="productos-hombres">
+
+            <div class="titulo-seccion">
+
+                <span>PARA ELLOS</span>
+
+                <h2>Colección masculina</h2>
+
+                <p>
+                    Prendas modernas para expresar tu personalidad.
+                </p>
+
+            </div>
+
+            <div class="contenedor-productos">
+
+                <!-- PRODUCTO 1 -->
+
+                <article class="producto-card">
+
+                    <div class="producto-imagen">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85"
+                            alt="Polo básico masculino"
+                            loading="lazy"
+                        >
+
+                        <span class="etiqueta-producto">
+                            DESTACADO
+                        </span>
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span>HOMBRES</span>
+
+                        <h3>Polo clásico</h3>
+
+                        <p>Consultar precio</p>
+
+                        <a href="#contacto" class="boton-producto">
+                            CONSULTAR
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 2 -->
+
+                <article class="producto-card">
+
+                    <div class="producto-imagen">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85"
+                            alt="Chaqueta de moda masculina"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span>HOMBRES</span>
+
+                        <h3>Chaqueta moderna</h3>
+
+                        <p>Consultar precio</p>
+
+                        <a href="#contacto" class="boton-producto">
+                            CONSULTAR
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 3 -->
+
+                <article class="producto-card">
+
+                    <div class="producto-imagen">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=85"
+                            alt="Pantalón de vestir masculino"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span>HOMBRES</span>
+
+                        <h3>Pantalón moderno</h3>
+
+                        <p>Consultar precio</p>
+
+                        <a href="#contacto" class="boton-producto">
+                            CONSULTAR
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             PRODUCTOS FEMENINOS
+        ================================== -->
+
+        <section class="productos seccion productos-mujer"
+        id="productos-mujeres">
+
+            <div class="titulo-seccion">
+
+                <span>PARA ELLAS</span>
+
+                <h2>Colección femenina</h2>
+
+                <p>
+                    Elegancia y sofisticación para cada ocasión.
+                </p>
+
+            </div>
+
+            <div class="contenedor-productos">
+
+                <!-- PRODUCTO 1 -->
+
+                <article class="producto-card">
+
+                    <div class="producto-imagen">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85"
+                            alt="Vestido elegante femenino"
+                            loading="lazy"
+                        >
+
+                        <span class="etiqueta-producto">
+                            DESTACADO
+                        </span>
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span>MUJERES</span>
+
+                        <h3>Vestido elegante</h3>
+
+                        <p>Consultar precio</p>
+
+                        <a href="#contacto" class="boton-producto">
+                            CONSULTAR
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 2 -->
+
+                <article class="producto-card">
+
+                    <div class="producto-imagen">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=800&q=85"
+                            alt="Prenda femenina de moda"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span>MUJERES</span>
+
+                        <h3>Blusa exclusiva</h3>
+
+                        <p>Consultar precio</p>
+
+                        <a href="#contacto" class="boton-producto">
+                            CONSULTAR
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCTO 3 -->
+
+                <article class="producto-card">
+
+                    <div class="producto-imagen">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85"
+                            alt="Conjunto de moda femenina"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span>MUJERES</span>
+
+                        <h3>Conjunto moderno</h3>
+
+                        <p>Consultar precio</p>
+
+                        <a href="#contacto" class="boton-producto">
+                            CONSULTAR
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             BANNER
+        ================================== -->
+
+        <section class="banner-exclusivo">
+
+            <div class="banner-contenido">
+
+                <span>ÉLÉGANCE FASHION BOUTIQUE</span>
+
+                <h2>Tu estilo. Tu esencia.</h2>
+
+                <p>
+                    La moda es la manera de expresar quién eres.
+                </p>
+
+                <a href="#coleccion" class="boton-dorado">
+                    VER COLECCIÓN
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             NOSOTROS
+        ================================== -->
+
+        <section class="nosotros seccion" id="nosotros">
+
+            <div class="nosotros-imagen">
+
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85"
+                    alt="Interior de una tienda de moda"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="nosotros-contenido">
+
+                <span>NUESTRA ESENCIA</span>
+
+                <h2>
+                    La elegancia nunca pasa de moda.
+                </h2>
+
+                <p>
+                    En ÉLÉGANCE creemos que cada prenda cuenta una
+                    historia y que el estilo es una forma de expresar
+                    quiénes somos.
+                </p>
+
+                <p>
+                    Ofrecemos una selección de moda masculina y femenina
+                    para quienes buscan combinar personalidad, diseño
+                    y elegancia.
+                </p>
+
+                <a href="#contacto" class="boton-dorado">
+                    CONÓCENOS
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             CONTACTO
+        ================================== -->
+
+        <section class="contacto seccion" id="contacto">
+
+            <div class="titulo-seccion">
+
+                <span>ESTAMOS PARA ATENDERTE</span>
+
+                <h2>Hablemos de estilo</h2>
+
+                <p>
+                    Contáctanos para consultar nuestros productos.
+                </p>
+
+            </div>
+
+            <div class="contacto-contenedor">
+
+                <div class="contacto-item">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <h3>Correo electrónico</h3>
+
+                    <p>Próximamente</p>
+
+                </div>
+
+                <div class="contacto-item">
+
+                    <i class="fab fa-whatsapp"></i>
+
+                    <h3>WhatsApp</h3>
+
+                    <p>Próximamente</p>
+
+                </div>
+
+                <div class="contacto-item">
+
+                    <i class="fas fa-map-marker-alt"></i>
+
+                    <h3>Ubicación</h3>
+
+                    <p>Próximamente</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         PIE DE PÁGINA
+    ================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-contenido">
+
+            <div class="footer-marca">
+
+                <h2>ÉLÉGANCE</h2>
+
+                <span>FASHION BOUTIQUE</span>
+
+                <p>
+                    Elegancia, estilo y exclusividad
+                    para cada momento.
+                </p>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Explorar</h3>
+
+                <a href="#inicio">Inicio</a>
+                <a href="#hombres">Hombres</a>
+                <a href="#mujeres">Mujeres</a>
+                <a href="#nosotros">Nosotros</a>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Información</h3>
+
+                <a href="#contacto">Contacto</a>
+                <a href="#coleccion">Colección</a>
+
+            </div>
+
+
+            <div class="footer-redes">
+
+                <h3>Síguenos</h3>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-inferior">
+
+            <p>
+                © 2026 ÉLÉGANCE FASHION BOUTIQUE.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
